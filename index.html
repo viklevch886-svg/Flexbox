@@ -25,7 +25,7 @@
 <nav class="navbar">
 
 <div class="logo">
-Vioty
+<strong>Vioty</strong>
 </div>
 
 <ul class="menu">
@@ -51,29 +51,32 @@ Vioty
 <div class="hero-wrapper">
 
 <div class="hero-text">
+  <h1>
+<b>
+Feel inside cold
+with our delicious
+</b>
+<span>ice-cream.</span>
+</h1>
 
 <p class="small-title">
 Sweet fun, full of milk.
 </p>
 
-<h1>
-Feel inside cold
-with our delicious
-<span>ice-cream.</span>
-</h1>
+
 
 <p class="hero-description">
-
+<i>
 Some food has looked so awful that it's looked
 like something that the dog's brought home,
 yet after one mouthful I've been left eating
 my thoughts.
-
+</i>
 </p>
 
-<a href="#" class="btn">
+<button class="btn" data-modal-open>
 Buy Now
-</a>
+</button>
 
 </div>
 
@@ -81,23 +84,11 @@ Buy Now
 
 <img src="img/img-main.png" alt="Ice Cream">
 
-<div class="circle one">
-A
-</div>
+</div> 
 
-<div class="circle two">
-G
-</div>
+</div> 
 
-<div class="circle three">
-N
-</div>
-
-</div>
-
-</div>
-
-</div>
+</div> 
 
 </header>
 
@@ -105,7 +96,7 @@ N
   <div class="container">
 
     <div class="about-text">
-      <h2>About Us</h2>
+      <h2><u>About Us</u></h2>
 
       <p>
         We create premium ice cream made from natural ingredients.
@@ -128,12 +119,12 @@ N
 
 <h2>
 
-Porem ipsum dolor sit amet,
+<b><i>Porem ipsum dolor sit amet,
 consectetur adipiscing elit.
 <span>Nunc vulputate libero</span>
 et velit interdum,
 ac aliquet odio mattis.
-
+</i></b>
 </h2>
 
 </div>
@@ -148,7 +139,7 @@ ac aliquet odio mattis.
 
 <div class="title-row">
 
-<h2>Our Product</h2>
+<h2><u>Our Product</u></h2>
 
 <div class="arrows">
 
@@ -299,9 +290,11 @@ your food
 </h2>
 
 <p>
+<b>
 Some food has looked so awful that it's looked like something
 that the dog's brought home, yet after one mouthful I've been
 left eating my thoughts.
+</b>  
 </p>
 
 <ul class="app-list">
@@ -436,6 +429,32 @@ dog's brought home.
 </div>
 
 </footer>
+
+<!-- ================= MODAL ================= -->
+
+<div class="backdrop is-hidden" data-modal>
+
+    <div class="modal">
+
+        <button class="btn-close" data-modal-close>
+            ✕
+        </button>
+
+        <h2>Buy Ice Cream</h2>
+
+        <p>
+            Thank you for choosing Vioty!
+        </p>
+
+        <p>
+            Our manager will contact you soon.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="main.js"></script>
 
 </body>
 </html>
